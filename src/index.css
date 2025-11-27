@@ -1,2 +1,9 @@
 @import "tailwindcss";
 
+/* Убедитесь, что контейнер занимает всю ширину */
+#root {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0 16px;
+}
